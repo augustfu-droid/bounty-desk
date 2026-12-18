@@ -1,0 +1,5 @@
+node_modules/
+*.tmp
+monid-live-export.json
+.env
+.env.*

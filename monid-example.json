@@ -1,0 +1,34 @@
+{
+  "issues": [
+    {
+      "url": "https://github.com/demo-owner/demo-repository/issues/1",
+      "title": "[DEMO] Improve keyboard navigation",
+      "state": "open",
+      "body": "Synthetic $250 bounty. Confirm scope, eligibility and funding with the maintainer before work.",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    }
+  ],
+  "audit": {
+    "mode": "offline-fixture",
+    "repo": "demo-owner/demo-repository",
+    "provider": "litescrape",
+    "endpoint": "/github/issues",
+    "networkRequests": 0,
+    "runAttempts": 0,
+    "possibleCharge": false,
+    "quotedCostUsd": null,
+    "actualCostUsd": null,
+    "budgetUsd": 0.00015,
+    "candidatesOnly": true,
+    "publicVisibility": "synthetic",
+    "syncGuaranteed": false,
+    "status": "synthetic-demo",
+    "dropped": {
+      "pullRequest": 1,
+      "invalid": 0,
+      "duplicate": 0,
+      "private": 0
+    },
+    "hasMore": false
+  }
+}
